@@ -17,5 +17,11 @@ uv.lock
 # IDE configurations
 .vscode/
 .idea/   
+.ipynb_checkpoints/
+basetts_outputs_use_bert/
+basetts_outputs/
+multilingual_ckpts
+basetts_outputs_package/
 
+*.zip
 *.wav
